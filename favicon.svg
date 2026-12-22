@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0f1115"/>
-  <path d="M16 46L32 30L48 46" fill="none" stroke="#7c3aed" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M16 32L32 16L48 32" fill="none" stroke="#10b981" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024.00 1024.00" role="img" aria-label="Propel Group"><rect width="1024" height="1024" rx="200" fill="#0f1115"/><g transform="translate(249.80 111.80) scale(9.2000) translate(-20 -8)"><path fill="#10b981" fill-rule="evenodd" d="M20 8H54A26 26 0 0 1 54 60H44L32 48L20 60ZM44 25V43H54A9 9 0 0 0 54 25Z"/><path fill="#8b5cf6" d="M32 58L44 70V95L32 83L20 95V70Z"/></g></svg>

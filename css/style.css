@@ -116,6 +116,10 @@ h6 {
     color: var(--accent-mint);
 }
 
+.logo img {
+    display: block;
+}
+
 .nav-links {
     display: flex;
     gap: 2rem;
@@ -639,6 +643,10 @@ body.human-mode .glass-panel {
 
 body.human-mode .hero-section {
     background: white;
+}
+
+body.human-mode .logo img {
+    content: url("../images/logo-on-light.svg");
 }
 
 /* Scroll Animation Classes */
