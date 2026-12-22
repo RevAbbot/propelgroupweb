@@ -1,6 +1,5 @@
 # Propel Group — https://propelgroup.ai
 # All search engines and AI assistants are welcome to crawl and cite this site.
-# Old page copies (index-old.html, index-ai-original.html) carry a noindex tag instead of a Disallow, so crawlers can see it.
 
 User-agent: *
 Allow: /
