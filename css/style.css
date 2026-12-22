@@ -577,7 +577,7 @@ h6 {
 .toggle-label {
     font-weight: 600;
     font-size: 0.9rem;
-    color: var(--text-primary);
+    color: #f8fafc; /* Fixed: the pill stays dark in Human Mode */
 }
 
 .switch {
