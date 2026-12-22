@@ -163,3 +163,38 @@ document.addEventListener('DOMContentLoaded', () => {
             })
         );
     }
+
+    // Contact form: send in the background so the visitor stays on the page.
+    // Without JavaScript the form still posts to its action URL.
+    const contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+        const submitButton = contactForm.querySelector('button[type="submit"]');
+        const status = document.getElementById('contact-status');
+
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            submitButton.disabled = true;
+            status.className = 'form-status';
+            status.textContent = 'Sending...';
+
+            try {
+                const response = await fetch(contactForm.action, {
+                    method: 'POST',
+                    headers: { Accept: 'application/json' },
+                    body: new FormData(contactForm)
+                });
+                const result = await response.json();
+                if (!response.ok || !result.success) throw new Error('Form service rejected the message');
+
+                contactForm.reset();
+                status.classList.add('is-success');
+                status.textContent = "Thank you. Your message is on its way, and we'll follow up within one business day.";
+            } catch (error) {
+                console.error('Contact form:', error);
+                status.classList.add('is-error');
+                status.textContent = 'Your message did not send. Please try again, or email info@propelgroup.ai.';
+            } finally {
+                submitButton.disabled = false;
+            }
+        });
+    }

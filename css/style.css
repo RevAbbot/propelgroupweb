@@ -969,11 +969,104 @@ a.btn-audit {
     color: var(--text-secondary);
 }
 
-.contact-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1.5rem;
-    justify-content: center;
+/* ---------- Contact form ---------- */
+.contact-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+    max-width: 680px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-field-wide {
+    grid-column: 1 / -1;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    display: block;
+    width: 100%;
+    padding: 0.8rem 1rem;
+    font: inherit;
+    color: var(--text-primary);
+    background-color: var(--bg-dark);
+    border: 1px solid #64748b;
+    border-radius: 8px;
+    color-scheme: dark;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.form-field input:focus-visible,
+.form-field select:focus-visible,
+.form-field textarea:focus-visible {
+    outline: 2px solid var(--accent-cyan);
+    outline-offset: 1px;
+}
+
+.form-trap {
+    display: none;
+}
+
+.form-submit {
+    margin-top: 0.5rem;
+    text-align: center;
+}
+
+.form-submit .btn-pulse {
+    font-family: inherit;
+}
+
+.form-submit .btn-pulse:disabled {
+    opacity: 0.6;
+    cursor: wait;
+    animation: none;
+}
+
+.form-status {
+    margin-top: 1.25rem;
+}
+
+.form-status:empty {
+    display: none;
+}
+
+.form-status.is-success {
+    color: var(--accent-mint);
+}
+
+.form-status.is-error {
+    color: #fca5a5;
+}
+
+.contact-alt {
+    margin-top: 2rem;
+    color: var(--text-secondary);
+}
+
+.contact-alt a {
+    color: var(--accent-mint);
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .contact-card {
+        padding: 3rem 1.25rem;
+    }
+
+    .contact-form {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* ---------- Cross-sell ---------- */
