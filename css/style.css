@@ -813,19 +813,14 @@ a.btn-audit {
     color: var(--text-secondary);
 }
 
-.services-split {
+.services-overview {
     padding: 6rem 0;
 }
 
-.split-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-}
-
-.service-panel,
-.cross-card {
+.service-panel {
     display: flex;
+    max-width: 900px;
+    margin: 0 auto;
     flex-direction: column;
     padding: 2.5rem;
     border-radius: 16px;
@@ -834,8 +829,7 @@ a.btn-audit {
     transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-.service-panel:hover,
-.cross-card:hover {
+.service-panel:hover {
     transform: translateY(-6px);
 }
 
@@ -849,16 +843,6 @@ a.btn-audit {
     box-shadow: 0 10px 40px rgba(124, 58, 237, 0.25);
 }
 
-.theme-books {
-    background: linear-gradient(160deg, var(--bg-glass), rgba(16, 185, 129, 0.16));
-    border-top: 3px solid var(--accent-mint);
-}
-
-.theme-books:hover {
-    border-color: var(--accent-mint);
-    box-shadow: 0 10px 40px rgba(16, 185, 129, 0.22);
-}
-
 .service-tag {
     font-size: 0.8rem;
     letter-spacing: 0.1em;
@@ -867,15 +851,13 @@ a.btn-audit {
     margin-bottom: 1rem;
 }
 
-.service-panel h3,
-.cross-card h3 {
+.service-panel h3 {
     font-size: 1.9rem;
     line-height: 1.25;
     margin-bottom: 1rem;
 }
 
-.service-panel p,
-.cross-card p {
+.service-panel p {
     color: var(--text-secondary);
     margin-bottom: 1.5rem;
 }
@@ -903,7 +885,6 @@ a.btn-audit {
 }
 
 .theme-ai .service-list li::before { background: var(--accent-violet); }
-.theme-books .service-list li::before { background: var(--accent-mint); }
 
 .service-link {
     margin-top: auto;
@@ -911,7 +892,6 @@ a.btn-audit {
 }
 
 .theme-ai .service-link { color: #a78bfa; }
-.theme-books .service-link { color: var(--accent-mint); }
 
 .synergy-grid {
     display: grid;
@@ -1069,16 +1049,6 @@ a.btn-audit {
     }
 }
 
-/* ---------- Cross-sell ---------- */
-.cross-sell {
-    padding: 2rem 0 6rem;
-}
-
-.cross-card {
-    max-width: 900px;
-    margin: 0 auto;
-}
-
 /* ---------- Footer ---------- */
 .site-footer {
     padding: 3rem 0 1.5rem;
@@ -1120,89 +1090,12 @@ a.btn-audit {
     color: var(--text-secondary);
 }
 
-/* ---------- Bookkeeping page accent ---------- */
-.page-books .scramble-text { color: var(--accent-mint); }
-.page-books .problem-card { border-left-color: var(--accent-mint); }
-.page-books .roadmap-step .step-marker { border-color: var(--accent-mint); color: var(--accent-mint); }
-.page-books .roadmap-step:hover .step-marker {
-    background: var(--accent-mint);
-    color: var(--bg-dark);
-    box-shadow: 0 0 20px rgba(16, 185, 129, 0.5);
-}
-.page-books .bento-card:hover { border-color: var(--accent-mint); }
-.page-books .bento-grid {
-    grid-template-rows: none;
-    grid-auto-rows: 240px;
-}
-
-.plans-section {
-    padding: 6rem 0;
-}
-
-.plans-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
-}
-
-.plan-card {
-    position: relative;
-    padding: 2.5rem 2rem;
-    border-radius: 16px;
-}
-
-.plan-card.featured {
-    border: 1px solid var(--accent-mint);
-    box-shadow: 0 10px 40px rgba(16, 185, 129, 0.15);
-}
-
-.plan-card h3 {
-    font-size: 1.6rem;
-    margin-bottom: 0.5rem;
-}
-
-.plan-desc {
-    color: var(--text-secondary);
-    margin-bottom: 1.5rem;
-}
-
-.plan-card .service-list li::before { background: var(--accent-mint); }
-
-.plan-badge {
-    position: absolute;
-    top: -12px;
-    left: 2rem;
-    padding: 0.2rem 0.75rem;
-    border-radius: 4px;
-    font-size: 0.75rem;
-    background: var(--accent-mint);
-    color: var(--bg-dark);
-}
-
-.plans-note {
-    text-align: center;
-    margin-top: 2.5rem;
-    color: var(--text-secondary);
-}
-
-.plans-note a {
-    color: var(--accent-mint);
-    text-decoration: none;
-}
-
 @media (max-width: 900px) {
-    .split-grid,
-    .synergy-grid,
-    .plans-grid {
+    .synergy-grid {
         grid-template-columns: 1fr;
     }
 
-    .page-books .bento-grid {
-        grid-auto-rows: auto;
-    }
-
-    .service-panel,
-    .cross-card {
+    .service-panel {
         padding: 2rem 1.5rem;
     }
 }
